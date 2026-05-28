@@ -7,6 +7,7 @@ import studyplanmaker from './assets/studyplanmaker.png'
 import newsletter from './assets/newsletter.png'
 import portfolioImg from './assets/portfolio.png'
 import sketchy from './assets/sketchy.png'
+import forest from './assets/forest.jpg'
 import './App.css'
 
 const AnimatedText = ({ text }: { text: string }) => {
@@ -200,6 +201,16 @@ function App() {
       longDescription: "An ongoing small Unity RPG game project where I've been exploring game development. This project has been a great way to collect experiences in game development and learn about design workflows. The visual elements and character designs were created using Procreate, while I've been experimenting with RPG mechanics and interactions in Unity with C#.",
       technologies: ["Unity", "C#", "Procreate", "Game Design", "2D Graphics"],
       link: "https://github.com/estellaaaa/this-is-sketchy"
+    }
+    ,
+    {
+      id: 5,
+      title: "Porta",
+      shortDescription: "A Unity + Blender puzzle game where you catch a cat",
+      image: forest,
+      longDescription: "Porta is a short Unity game created with Blender assets. It contains four distinct scenes and animations where the player must solve riddles and puzzles to catch a mischievous cat. The project explores level design, puzzle mechanics, and interactive storytelling across small 3D environments.",
+      technologies: ["Unity", "Blender", "C#", "3D Modeling", "Game Design"],
+      link: "https://showtime.f4.htw-berlin.de/ws25/bachelor/b3-3d-design-workflow/"
     }
   ];
 
